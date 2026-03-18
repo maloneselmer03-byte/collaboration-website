@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class Collaboration Website</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; }
+    header { background: #333; color: white; padding: 15px; text-align: center; }
+    nav { background: #555; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; }
+    section { padding: 20px; }
+    .card { border: 1px solid #ccc; padding: 15px; margin: 10px 0; border-radius: 10px; }
+    footer { background: #333; color: white; text-align: center; padding: 10px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Our Collaborative Website</h1>
+  <p>Created by Student 1 and Student 2</p>
+</header>
+
+<nav>
+  <a href="#student1">Student 1 Feature</a>
+  <a href="#student2">Student 2 Feature</a>
+</nav>
+
+<section id="student1">
+  <h2>Student 1 Feature</h2>
+  <div class="card">
+    <p>This section contains the feature created by Student 1.</p>
+    <button onclick="alert('Hello from Student 1!')">Click Me</button>
+  </div>
+</section>
+
+<section id="student2">
+  <h2>Student 2 Feature</h2>
+  <div class="card">
+    <p>This section contains the feature created by Student 2.</p>
+    <input type="text" placeholder="Type something" oninput="document.getElementById('output').innerText=this.value">
+    <p id="output"></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Class Collaboration Project</p>
+</footer>
+
+</body>
+</html>
